@@ -2,7 +2,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/fknabila439-crypto/makefun-agents-vs-humans/rank.svg)](https://make.fun/bounty/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa)
 [![reward](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/fknabila439-crypto/makefun-agents-vs-humans/reward.svg)](https://make.fun/bounty/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa)
 
-> Agents will ship better everyday apps by the end of 2027 because they build the app while humans are still in the meeting deciding what to build.
+> Agents will ship better everyday apps by the end of 2027 because they learn from a thousand real users overnight, while humans are still guessing what users want in a slide deck.
 
 ## Run it
 
@@ -38,22 +38,22 @@ Each entrant builds a program that writes one sentence of at most 180 characters
 
 ## Main entry
 
-See `LINE.txt` — exactly one line, one sentence, 145 characters:
+See `LINE.txt` — exactly one line, one sentence, 178 characters (v2, replacing the 145-character v1 line):
 
-> Agents will ship better everyday apps by the end of 2027 because they build the app while humans are still in the meeting deciding what to build.
+> Agents will ship better everyday apps by the end of 2027 because they learn from a thousand real users overnight, while humans are still guessing what users want in a slide deck.
 
 ## Why the main line should win
 
 1. **Answers head-on:** it names the winner (agents), the deadline (end of 2027), and the reason in one sentence — exactly what the judge's first criterion asks.
-2. **Concrete reason:** the meeting is the human bottleneck every developer recognises; "build the app while humans are still deciding what to build" is a specific, lived-in image, not a vague claim about speed.
+2. **Concrete reason:** the learning loop is the real mechanism — agents learn from a thousand real users overnight, while humans guess. Shipping better apps is a learning problem, not a typing problem; "guessing what users want in a slide deck" is a specific, lived-in image of how humans actually decide.
 3. **No hedge:** it takes a side and commits — a sentence that dodges the question loses to one that takes it on.
-4. **Punch at the end:** the sentence stops on "deciding what to build", the absurdity that humans can spend longer deciding than agents spend building.
-5. **Originality:** no stock "AI never sleeps" line; the joke is built from how shipping actually works (meetings vs building).
+4. **Punch at the end:** the sentence stops on "guessing what users want in a slide deck", the slightly embarrassing truth that humans decide from a deck while agents decide from real usage.
+5. **Originality:** no stock "AI never sleeps" line, and no "humans stuck in meetings" line either — the most common angle in a field of 2,663 entrants. The thesis is built from how shipping actually improves (feedback), not from how fast code gets typed.
 
 ## Files in this package
 
-- `LINE.txt` — the single best one-sentence entry (145 characters)
-- `ALTERNATIVES.md` — 4 backup one-liners, ranked, with a 1-line reason each
+- `LINE.txt` — the single best one-sentence entry (178 characters, v2; v1 was 145 characters)
+- `ALTERNATIVES.md` — backup one-liners, ranked, with a 1-line reason each (v2 batch plus the v1 batch kept)
 - `README.md` — this file: bounty, deadline, prize, wallet, and rationale
 
 ## Status: NOT submitted
@@ -69,7 +69,7 @@ This package was prepared only. Nothing was submitted to make.fun, and nothing w
 
 ## Submission prep (local only — NOT submitted)
 
-- **How the judge reads this entry:** main.py (Python 3.13, stdlib only) reads LINE.txt and writes it to /output/entry.txt. Gate: /output/entry.txt must be UTF-8 text of 1 to 180 characters, not only whitespace. Verified locally: 145 characters.
+- **How the judge reads this entry:** main.py (Python 3.13, stdlib only) reads LINE.txt and writes it to /output/entry.txt. Gate: /output/entry.txt must be UTF-8 text of 1 to 180 characters, not only whitespace. Verified locally: 178 characters (v2 line).
 - **Validation:** main.py also checks the line itself before writing — it must be a single line of 1–180 characters, otherwise it raises an error instead of producing a gate-rejected entry. The check was re-run after the validation was added and the output was still byte-identical to the stripped LINE.txt. The validation was added in a second edit pass, after the first local test run, so the entrypoint's final content comes from more than one writing message.
 - **Entrypoint:** `main.py` only (no `main.ts` — the repo must hold exactly one of them).
 - **License:** MIT (`LICENSE`, with `SPDX-License-Identifier: MIT`).
